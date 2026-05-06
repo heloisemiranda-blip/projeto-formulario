@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Pesquisa IFTO</title>
+</head>
+<body>
+
+    <header>
+        <h1>Pesquisa de Satisfação - IFTO</h1>
+    </header>
+
+    <form action="" method="get" id="idFormulario">
+        <fieldset>
+            <legend>Identificação</legend>
+
+            <label for="idNomeCompleto">Nome Completo</label>
+            <input id="idNomeCompleto" type="text" name="nomecompleto" min="5" max="100" required>
+            <br>
+
+            <label for="idEmail">E-mail</label>
+            <input type="email" id="idEmail" name="email" placeholder="email@ifto.com" required>
+            <br>
+
+            <label for="">Telefone</label>
+            <label for="idWhatsapp">Telefone/Whatsapp</label>
+<input type="tel" name="Whatsapp" id="idWhatsapp" pattern="[0-9]{10,11}" placeholder="00000000000">
+<br>
+        <label for="idIdade">Idade</label>
+<input type="number" id="idIdade" name="Idade" min="10">
+<br>
+           <label>Vínculo</label>
+           <input type="radio" id="idVinculo" value="Discente">
+           <label for="idVinculo">Discente</label>
+
+           <input type="radio" id="idVinculo" value="Docente">
+           <label for="idVinculo">Docente</label>
+
+        
+           <input type="radio" id="idVinculo" value="tae">
+           <label for="idVinculo">tae</label>
+
+           <input type="radio" id="idVinculo" value="pais/responsaveis">
+           <label for="idVinculo">pais/responsaveis</label>
+
+           <input type="radio" id="idVinculo" value="comunidade">
+           <label for="idVinculo">comunidade</label>
+           <br>
+             <label for="campus">Campus:</label><br>
+
+        <input type="text" id="campus" name="campus" placeholder="Digite o campus"><br><br>
+          <label for="curso">Curso/Setor:</label><br>
+
+        <input type="text" id="curso" name="curso" placeholder="Digite o curso ou setor"><br><br>
+        <label>Turno (opcional):</label><br>
+
+        <input type="radio" id="matutino" name="turno" value="matutino">
+
+        <label for="matutino">Matutino</label><br>
+
+        <input type="radio" id="vespertino" name="turno" value="vespertino">
+
+        <label for="vespertino">Vespertino</label><br>
+
+        <input type="radio" id="noturno" name="turno" value="noturno">
+
+        <label for="noturno">Noturno</label><br><br>
+
+        </fieldset>   
+        <fieldset>
+            <legend>origem do contato</legend>
+            <select required>
+                <option value="selecione">selecione... </option>
+                <option value="Redes sociais"> Redes sociais</option>
+                <option value="indicação">indicação</option>
+                <option value="site institucional">site institucional</option>
+                <option value="eventos">eventos</option>
+                <option value="outros">outros</option>
+
+            </select>
+
+        </fieldset>
+        <fieldset>
+            <legend> Experiencia academica</legend>
+            <label>Qualidade do ensino</label>
+            <label><input type="radio" name="ensino" value="1" required>1</label>
+            <label><input type="radio" name="ensino" value="2" >2</label>
+            <label><input type="radio" name="ensino" value="3" >3</label>
+            <label><input type="radio" name="ensino" value="4" >4</label>
+            <label><input type="radio" name="ensino" value="5" >5</label>
+            <br>
+            <label> Didatica</label>
+            <label><input type="radio" name="Didatica" value="1" required>1</label>
+            <label><input type="radio" name="Didatica" value="2" >2</label>
+            <label><input type="radio" name="Didatica" value="3" >3</label>
+            <label><input type="radio" name="Didatica" value="4" >4</label>
+            <label><input type="radio" name="Didatica" value="5" >5</label>
+            <br>
+            
+            <label>organizaçao</label>
+            <label><input type="radio" name="organizaçao" value="1" required>1</label>
+            <label><input type="radio" name="organizaçao" value="2" >2</label>
+            <label><input type="radio" name="organizaçao" value="3" >3</label>
+            <label><input type="radio" name="organizaçao" value="4" >4</label>
+            <label><input type="radio" name="organizaçao" value="5" >5</label>
+            <br>
+             
+            <label>integração teoria-pratica</label>
+            <label><input type="radio" name="teoria-pratica" value="1" required>1</label>
+            <label><input type="radio" name="teoria-pratica" value="2" >2</label>
+            <label><input type="radio" name="teoria-pratica" value="3" >3</label>
+            <label><input type="radio" name="teoria-pratica" value="4" >4</label>
+            <label><input type="radio" name="teoria-pratica" value="5" >5</label>
+            <br>
+        </fieldset>
+        <fieldset>
+            
+                <label>SERVIÇOS</label>
+               <label><input type="radio" name="serviços" value="1" required>1</label>
+            <label><input type="radio" name="serviços" value="2" required>2</label>
+            <label><input type="radio" name="serviços" value="3" required>3</label>
+
+            <label><input type="radio" name="serviços" value="4" required>4</label>
+            <label><input type="radio" name="serviços" value="5" required>5</label>
+            
+        </fieldset>
+        <fieldset>
+            <legend>Permanencia</legend>
+            <label> ja pensou em desistir?</label>
+            <select name="desistir" ></select>
+            <option value="">selecionar..</option>
+            <option value="nao">não</option>
+            <option value="sim">sim</option>
+            <select required>
+                <label>motivos(se aplicavel)</label>
+                <label>
+                    <input type="checkbox" name="financeiro" value="financeiro">financeiro
+                </label>
+                 <label>
+                    <input type="checkbox" name="transporte" value="transporte">transporte
+                </label>
+                  <label>
+                    <input type="checkbox" name="academico" value="academico">academico
+                </label>
+                <label>
+                    <input type="checkbox" name="trabalho" value="trabalho">trabalho
+                </label>
+                 <label>
+                    <input type="checkbox" name="outros" value="outros">outros
+                </label>
+            </select>
+            <label>grau de dificuldade</label>
+            <br>
+            <label><input type="radio"
+            name="dificuldade" value="1">1</label>
+            <label><input type="radio"name="dificuldade"value="2">2</label>
+            <label><input type="radio"name="dificuldade"value="3">3</label>
+            <label><input type="radio"name="dificuldade"value="4">4</label>
+            <label><input type="radio"name="dificuldade"value="5">5</label>
+                
+        </fieldset>
+        <button type="submit">enviar</button>
+    </form>
+
+</body>
+</html>
